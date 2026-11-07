@@ -1,0 +1,7 @@
+while searching for a product, see if you can make it prioritize searched ordering of word
+eg: on searching for blue apple
+among products "blue and green apples" and "apples by blue"
+it prioritises "blue and green apple"
+maybe we could also add that if a target word occurred first then it's prioritised
+and from this example, can we get some kind of search which removes plural to match word
+eg: when searching for "apple", product "apples" should match
